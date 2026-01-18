@@ -1,0 +1,10 @@
+[package]
+name = "rusty-book-manager"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.7.5"
+
+[dev-dependencies]
+rstest = "0.18.2"
